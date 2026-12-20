@@ -1,4 +1,0 @@
-
-
-Pablo Llavata Romero.
-
